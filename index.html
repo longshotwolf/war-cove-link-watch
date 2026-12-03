@@ -129,7 +129,7 @@ function buildRow(L, tbody, n){
   ns.textContent = n + ".";
   nm.appendChild(ns);
   var na = document.createElement("a");
-  na.href = L.url; na.target = "_blank"; na.rel = "noopener";
+  na.href = L.url;
   na.textContent = L.label;
   nm.appendChild(na);
   var fp = document.createElement("div"); fp.className = "fp";
@@ -137,7 +137,7 @@ function buildRow(L, tbody, n){
   tdName.appendChild(nm); tdName.appendChild(fp);
   var tdAddr = document.createElement("td"); tdAddr.className = "addr";
   var a = document.createElement("a");
-  a.href = L.url; a.textContent = L.url; a.target = "_blank"; a.rel = "noopener";
+  a.href = L.url; a.textContent = L.url;
   tdAddr.appendChild(a);
   var tdNow = document.createElement("td"); tdNow.className = "num now";
   tdNow.textContent = "—";
