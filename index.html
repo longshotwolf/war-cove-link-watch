@@ -128,7 +128,10 @@ function buildRow(L, tbody, n){
   var ns = document.createElement("span"); ns.className = "lnum";
   ns.textContent = n + ".";
   nm.appendChild(ns);
-  nm.appendChild(document.createTextNode(L.label));
+  var na = document.createElement("a");
+  na.href = L.url; na.target = "_blank"; na.rel = "noopener";
+  na.textContent = L.label;
+  nm.appendChild(na);
   var fp = document.createElement("div"); fp.className = "fp";
   fp.textContent = L.fp;
   tdName.appendChild(nm); tdName.appendChild(fp);
